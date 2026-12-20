@@ -42,7 +42,7 @@ additional_build_steps:
 
   prepend_base: |
     RUN microdnf install -y oracle-epel-release-el9 && \
-        microdnf install -y python3.12 python3.12-pip python3.12-pyyaml yq jq sudo git which file && \
+        microdnf install -y python3.12 python3.12-pip python3.12-pyyaml yq jq sudo git which file newt && \
         pip3.12 install --no-cache-dir --only-binary :all: cryptography ansible-navigator passlib bcrypt jmespath dnspython && \
         ln -sf /usr/bin/python3.12 /usr/bin/python3 && \
         ln -sf /usr/bin/pip3.12 /usr/bin/pip && \
